@@ -102,13 +102,8 @@ function paint(
           ctx.fillRect(x - 1, 0, 1, height)
         }
       }
-    } else {
-      if (prevSpace !== Space.Out) {
-        addStop(x - 1, Math.floor)
-      }
-      if (type === 'c') {
-        return stops
-      }
+    } else if (prevSpace !== Space.Out) {
+      addStop(x - 1, Math.floor)
     }
     prevSpace = space
   }
