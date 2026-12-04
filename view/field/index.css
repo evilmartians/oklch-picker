@@ -68,10 +68,10 @@
   content: '';
   background: var(--surface-1);
   border-radius: 0 0 6px 6px;
+}
 
-  :hover& {
-    background: var(--surface-ui-accent);
-  }
+.field_control:hover::before {
+  background: var(--surface-ui-accent);
 }
 
 .field_control::after {
